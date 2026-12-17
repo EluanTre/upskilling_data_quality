@@ -47,5 +47,5 @@ class Visitors:
         return int(np.floor(visit))
 
 
-visitors = Visitors(100, 20)
-print(visitors.simulate_visit(date(2026, 12, 28), 15))
+# visitors = Visitors(100, 20)
+# print(visitors.simulate_visit(date(2026, 12, 28), 15))

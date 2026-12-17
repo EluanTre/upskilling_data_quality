@@ -1,2 +1,5 @@
 *.csv
+
+/tests
+src/__pycache__
 .venv
